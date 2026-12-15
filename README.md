@@ -19,13 +19,13 @@
 * **官方名称：** [YToo](https://y-too.net/aff.php?aff=7992)
 * **行业地位：** 花云分站，线路与花云相近、略逊一筹。
 * **我的邀请码：** [https://y-too.net/aff.php?aff=7992](https://y-too.net/aff.php?aff=7992)
-* **博客评测：** [【一线】YToo 花云分站 专线机场](https://travisblog.qzz.io/article/ytoo-review)
+* 🎁 最新优惠码与测速见博客评测：[【一线】YToo 花云分站 专线机场](https://travisblog.qzz.io/article/ytoo-review)
 
 ---
 
 ### ⚡ 技术规格与优势
 * **专线线路：** 专线接入，线路与花云相近、略逊一筹。
-* **协议支持：** 全面支持 **SS (Shadowsocks)** 及 **Trojan** 协议。
+* **协议支持：** 全面支持 **AnyTLS** 协议。
 * **软件兼容：** 完美适配 Clash, Surge, SS 等主流客户端。
 
 ---
