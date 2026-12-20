@@ -11,9 +11,9 @@
 ### 📖 品牌介绍
 * **官方名称：** [YToo](https://y-too.net/aff.php?aff=7992)
 * **行业地位：** 花云分站，线路与花云相近、略逊一筹。
-* **官网：** [官网](https://y-too.net/aff.php?aff=7992)
-* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/ytoo)
-* **备用链接：** [备用链接](https://y-too.net/aff.php?aff=7992)
+* **官网：** [YToo - 注册](https://y-too.net/aff.php?aff=7992)
+* **邀请码：** [使用邀请码注册YToo机场](https://go.travisbreaker34.dpdns.org/ytoo)
+* **备用链接：** [YToo - 官方注册](https://y-too.net/aff.php?aff=7992)
 * 🎁 最新优惠码与测速见博客评测：[【一线】YToo 花云分站 专线机场](https://travisblog.qzz.io/article/ytoo-review)
 
 ---
