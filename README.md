@@ -13,7 +13,6 @@
 * **行业地位：** 花云分站，线路与花云相近、略逊一筹。
 * **官网：** [YToo - 注册](https://y-too.net/aff.php?aff=7992)
 * **邀请码：** [使用邀请码注册YToo机场](https://go.travisbreaker34.dpdns.org/ytoo)
-* **备用链接：** [YToo - 官方注册](https://y-too.net/aff.php?aff=7992)
 * 🎁 最新优惠码与测速见博客评测：[【一线】YToo 花云分站 专线机场](https://travisblog.qzz.io/article/ytoo-review)
 
 ---
@@ -46,7 +45,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册 YToo 账号](https://y-too.net/aff.php?aff=7992)**
+1. **[点击这里注册 YToo 账号](https://go.travisbreaker34.dpdns.org/ytoo)**
 2. 根据您的设备下载对应客户端（Clash / Surge / SS）。
 3. 导入订阅链接，享受专线体验！
 
